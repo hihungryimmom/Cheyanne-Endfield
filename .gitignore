@@ -1,0 +1,14 @@
+/build/
+/out/
+__pycache__/
+*.pyc
+*.obj
+*.zip
+*.log
+.env
+
+/skills/
+/V06/stock/tools/CustomModel/skills/
+/V06/stock/tools/CustomModel/dsh-plugin/
+/HANDOFF.md
+/CREDITS.md

@@ -4,7 +4,7 @@
 
 ## Installation
 
-Close the game. Extract the release ZIP into the Better Endfield Next installation directory, merging the `models` and `modules` folders. Enable Cheyanne and its physics module in the launcher. Disable older copies of the model.
+Close the game. Extract the release ZIP into the Better Endfield Next installation directory, merging the `models` and `modules` folders. Enable Cheyanne and its physics module in the launcher.
 
 ## Credits and usage restrictions
 
